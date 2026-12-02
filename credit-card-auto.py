@@ -60,6 +60,7 @@ CATEGORY_MAP = {
     "Payment/Credit":        "Savings",
     "Professional Services": "Utilities",
     "Fee/Interest Charge": "Savings",
+    "Airfare": "Travel Fund",
 }
 
 CHASE_CATEGORY_MAP = {
